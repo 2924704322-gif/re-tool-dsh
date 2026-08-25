@@ -1,0 +1,11 @@
+# Python 缓存（rag_build_v2.py 冒烟生成）
+__pycache__/
+*.pyc
+
+# Node / 依赖（插件是源码包，不提交依赖）
+node_modules/
+*.log
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
